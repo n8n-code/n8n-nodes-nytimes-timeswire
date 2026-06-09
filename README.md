@@ -53,9 +53,13 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Default | Get content json, Get content |
+<details>
+<summary><b>Default</b> (2 operations)</summary>
+
+- Get Content JSON
+- Get Content
+
+</details>
 
 ---
 

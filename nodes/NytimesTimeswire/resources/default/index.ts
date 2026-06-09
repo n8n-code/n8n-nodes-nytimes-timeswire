@@ -15,9 +15,9 @@ export const defaultDescription: INodeProperties[] = [
 			},
 			"options": [
 				{
-					"name": "GET Content Json",
-					"value": "GET Content Json",
-					"action": "GET Content Json",
+					"name": "GET Content JSON",
+					"value": "GET Content JSON",
+					"action": "GET Content JSON",
 					"description": "",
 					"routing": {
 						"request": {
@@ -55,13 +55,13 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"GET Content Json"
+						"GET Content JSON"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Url",
+			"displayName": "URL",
 			"name": "url",
 			"required": true,
 			"description": "The complete URL of a specific news item, URL-encoded or backslash-escaped",
@@ -81,13 +81,13 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"GET Content Json"
+						"GET Content JSON"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "security_apikey",
 			"type": "string",
 			"default": "",
@@ -107,7 +107,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"GET Content Json"
+						"GET Content JSON"
 					]
 				}
 			}
@@ -232,7 +232,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "security_apikey",
 			"type": "string",
 			"default": "",

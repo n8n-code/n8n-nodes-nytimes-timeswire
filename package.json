@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-nytimes-timeswire",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "With the Times Newswire API, you can get links and metadata for Times articles and blog posts as soon as they are published on NYTimes.com. The Times Newswire API provides an up-to-the-minute strea..",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-nytimes-timeswire",
@@ -11,7 +11,7 @@
     "n8n-community-node-package",
     "openapi",
     "swagger",
-    "api",
+    "API",
     "automation",
     "workflow",
     "nytimes-timeswire"

@@ -3,14 +3,14 @@ import { defaultDescription } from './resources/default';
 
 export class NytimesTimeswire implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'nytimes-timeswire',
+		displayName: 'Nytimes Timeswire',
 		name: 'N8nDevNytimesTimeswire',
 		icon: { light: 'file:./nytimes-timeswire.png', dark: 'file:./nytimes-timeswire.dark.png' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'With the Times Newswire API, you can get links and metadata for Times articles and blog posts as soon as they are published on NYTimes.com. The Times Newswire API provides an up-to-the-minute strea..',
-		defaults: { name: 'nytimes-timeswire' },
+		defaults: { name: 'Nytimes Timeswire' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

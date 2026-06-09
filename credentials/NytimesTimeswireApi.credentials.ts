@@ -8,7 +8,7 @@ import type {
 export class NytimesTimeswireApi implements ICredentialType {
 	name = 'N8nDevNytimesTimeswireApi';
 
-	displayName = 'nytimes-timeswire API';
+	displayName = 'Nytimes Timeswire API';
 
 	icon: Icon = { light: 'file:../nodes/NytimesTimeswire/nytimes-timeswire.png', dark: 'file:../nodes/NytimesTimeswire/nytimes-timeswire.dark.png' };
 
@@ -22,7 +22,7 @@ export class NytimesTimeswireApi implements ICredentialType {
 			default: 'http://api.nytimes.com/svc/news/v3',
 			required: true,
 			placeholder: 'http://api.nytimes.com/svc/news/v3',
-			description: 'The base URL of your nytimes-timeswire API server',
+			description: 'The base URL of your Nytimes Timeswire API server',
 		},
 		{
 			displayName: 'API Key',
